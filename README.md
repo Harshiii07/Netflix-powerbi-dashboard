@@ -26,6 +26,6 @@ Group academic project (3 team members)
 
 ## Dashboard Preview
 ![Dashboard Preview](dashboard-preview-1.png)
-(dashboard-preview-2.png)
+dashboard-preview-2.png
 (dashboard-preview-3.png)
 (dashboard-preview-4.png)
